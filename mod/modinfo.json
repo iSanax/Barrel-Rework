@@ -1,0 +1,10 @@
+{
+  "type": "code",
+  "modid": "barrelrework",
+  "name": "Barrel Rework",
+  "authors": ["iSanax"],
+  "description": "Barrel Rework",
+  "version": "1.0.0",
+  "dependencies": {},
+  "side": "Client"
+}
